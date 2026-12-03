@@ -1,0 +1,10 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Gta5onlineHelper2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  }
+}
