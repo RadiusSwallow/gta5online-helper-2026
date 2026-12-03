@@ -1,0 +1,6 @@
+# a8ms-94279d
+*.lock.bak
+bin/
+.bundle/
+*.user
+Thumbs.db
