@@ -1,0 +1,4 @@
+# gta5online-helper-2026 gems (build a8ms-94279d)
+source "https://rubygems.org"
+
+gem "rake"
